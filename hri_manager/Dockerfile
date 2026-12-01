@@ -2,7 +2,7 @@
 # Dependabot proposes the updates.  Built for amd64 and arm64 by the Image workflow and pushed to ghcr.io; the
 # Supervisor builds it on the device instead while config.yaml has no image: line, and passes BUILD_ARCH and
 # BUILD_VERSION, which this file does not need
-FROM python:3.14-alpine@sha256:9e9fde4d32eedce0b661d9ab91e826b62dddf28e928c230ec55f1866cac66b01
+FROM python:3.15-alpine@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
