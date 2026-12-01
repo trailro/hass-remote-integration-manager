@@ -50,7 +50,7 @@ jobs:
         with:
           persist-credentials: false
       - name: App linter on the manager (frenck/action-app-linter)
-        uses: frenck/action-app-linter@b9cfd1bc62ba60d2c4fc96317b5f7ada5923f4a7  # v2.21.1
+        uses: frenck/action-app-linter@479f4f053b96ed00a83ce2c7d8f858e22475aa98  # v2.21.3
         with:
           path: hri_manager
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
@@ -61,15 +61,15 @@ jobs:
           python -m pip install --quiet --require-hashes -r hri_manager/requirements.txt
           python .github/stamp_children.py _stamped
       - name: App linter on a stamped release instance
-        uses: frenck/action-app-linter@b9cfd1bc62ba60d2c4fc96317b5f7ada5923f4a7  # v2.21.1
+        uses: frenck/action-app-linter@479f4f053b96ed00a83ce2c7d8f858e22475aa98  # v2.21.3
         with:
           path: _stamped/release
       - name: App linter on a stamped git instance
-        uses: frenck/action-app-linter@b9cfd1bc62ba60d2c4fc96317b5f7ada5923f4a7  # v2.21.1
+        uses: frenck/action-app-linter@479f4f053b96ed00a83ce2c7d8f858e22475aa98  # v2.21.3
         with:
           path: _stamped/git
       - name: App linter on an instance stamped from HRI 0.25.2's template (backup_pre, backup_post)
-        uses: frenck/action-app-linter@b9cfd1bc62ba60d2c4fc96317b5f7ada5923f4a7  # v2.21.1
+        uses: frenck/action-app-linter@479f4f053b96ed00a83ce2c7d8f858e22475aa98  # v2.21.3
         with:
           path: _stamped/release-0.25.2
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
